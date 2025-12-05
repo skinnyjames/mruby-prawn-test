@@ -1,0 +1,47 @@
+---
+mruby:
+  version: 3.4.0
+  release_no: 30400
+  git_commit: 40436e4e3cf918f309801fd63f7e4d0397338cab
+builds:
+  host:
+    https://github.com/jbreeden/mruby-zlib.git:
+      url: https://github.com/jbreeden/mruby-zlib.git
+      branch: master
+      commit: 96d3642d771089497683c0481466783e3653bfd1
+      version: 0.0.0
+    https://github.com/ksss/mruby-stringio.git:
+      url: https://github.com/ksss/mruby-stringio.git
+      branch: master
+      commit: 32acb9ea9ad1aa1db8088625252988e98770188a
+      version: 0.0.0
+    https://github.com/mattn/mruby-sha1.git:
+      url: https://github.com/mattn/mruby-sha1.git
+      branch: master
+      commit: 68fe648d6948e3f395eb64c07bf35530f82c2b34
+      version: 0.0.0
+    https://github.com/iij/mruby-regexp-pcre.git:
+      url: https://github.com/iij/mruby-regexp-pcre.git
+      branch: master
+      commit: 4a87b45ebe10706df4b4c4a5120f66e89ba2ddda
+      version: 0.0.0
+    https://github.com/skinnyjames/mruby-bin-theorem.git:
+      url: https://github.com/skinnyjames/mruby-bin-theorem.git
+      branch: main
+      commit: 5d87f55cc3e4020918c896d0a53740b0923da92e
+      version: 0.2.0
+    https://github.com/ksss/mruby-file-stat.git:
+      url: https://github.com/ksss/mruby-file-stat.git
+      branch: master
+      commit: 7d0e63a95a38b34c635b708874ec624c7c860507
+      version: 0.0.0
+    https://github.com/gromnitsky/mruby-dir-glob.git:
+      url: https://github.com/gromnitsky/mruby-dir-glob.git
+      branch: master
+      commit: 334c040a2e2c4c2689f8c3440168011f64d57ada
+      version: 0.0.1
+    https://github.com/iij/mruby-process.git:
+      url: https://github.com/iij/mruby-process.git
+      branch: master
+      commit: 95da206a5764f4e80146979b8e35bd7a9afd6850
+      version: 0.0.0
